@@ -9,10 +9,10 @@ body a:hover{
 
 }
 body {
-    background-color: #121212;
+    background-color: #1C1824;
     color: #f4f4f4;
     font-family: Arial, sans-serif;
-    font-style: italic;
+   
 }
 
 #wrapper {
@@ -31,14 +31,19 @@ body {
 
 .header {
     grid-area: hd;
-    background-color: rgba(119, 76, 190, 1);
-    padding: 20px;
+    background:linear-gradient(to bottom, rgba(28, 24, 36, 0.55), rgba(119, 76, 190, 0.75)),
+    url(/img/header.jpg);
+    padding: 30px; 
     text-align: center;
+    background-size: cover;
+    background-position: center;
+    
 }
 
 .nav {
     grid-area: nav;
-    background-color: #1f1f1f;
+    background-color: #16131E;
+    border-bottom: 2px rgba(119, 76, 190, 0.75);
     display: flex;
     justify-content: center;
     gap: 30px;
@@ -54,36 +59,39 @@ body {
 
 .aside {
     grid-area: as;
-    background-color: #1e1a29;
+    background-color: #221D2E;
     padding: 20px;
     border-left: 4px solid rgba(119, 76, 190, 1);
 }
 
 .main {
     grid-area: main;
-    background-color: #1e1e1e;
-    padding: 20px;
+    background-color: #221D2E;
+    padding: 24px;
+    border: 1px rgba(119, 76, 190, 0.75)
 }
 
 .extra {
     grid-area: extra;
-    background-color: #1e1e1e;
-    padding: 20px;
+    background-color: #221D2E;
+    padding: 24px;
+    border: 1px rgba(119, 76, 190, 0.75)
 }
 
 .live {
     grid-area: live;
-    background-color: #1e1e1e;
-    padding: 20px;
+    background-color: #221D2E;
+    padding: 24px;
+    border: 1px rgba(119, 76, 190, 0.75)
 }
 
 
 
 .footer1 {
     grid-area: ft1;
-    background:linear-gradient(to top,rgba(119, 76, 190, 1), blue );
-    color: #121212;
-    padding: 50px 20px;
+    background:linear-gradient(to top,rgba(119, 76, 190, 1), rgb(45, 25, 80, 1) );
+    color: #ffffff;
+    padding: 300px 20px;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -118,7 +126,9 @@ body {
 }
 
 .newsletter button:hover{
-color: rgba(119, 76, 190, 1);
+background-color: #F4B41A;
+color: #16131E;
+
 }
 
 .newsletter input {
@@ -134,12 +144,12 @@ color: rgba(119, 76, 190, 1);
 .newsletter button {
     width: 100%;
     padding: 12px;
-    background-color: #000000;
+    background-color: #16131E;
     color: #ffffff;
-    border-radius: 6px;
+    border: 1px rgba(255, 255 255,0.2);
     font-size: 15px;
     font-weight: bold;
-    cursor: pointer;
+    cursor:pointer;
     margin-top: 4px;
 
     
