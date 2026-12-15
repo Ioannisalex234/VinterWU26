@@ -199,20 +199,6 @@ color: #16131E;
     font-weight: bold;
 }
 
-
-
-
-
-
-
-.cards-grid {
-    display: grid;
-    grid-template-columns: 25% 25% 25% 25%;
-    gap: 20px;
-    padding: 20px;
-
-}
-
 .member-card {
     display: flex;
     flex-direction: column;
@@ -234,6 +220,7 @@ color: #16131E;
 .member-card img:hover {
     transform: scale(1.05);
     transition: transform 0.3s ease-in-out;
+    box-shadow: 0 0 39px rgba(119, 76, 190, 0.75);
 }
 .member-card-spec {
     display: flex;
@@ -258,7 +245,8 @@ color: #16131E;
 .member-card-spec img:hover {
     transform: scale(1.05);
     transition: transform 0.3s ease-in-out;
-}
+     box-shadow: 0 0 39px rgba(119, 76, 190, 0.75);
+} 
 .card {
     display: inline-block;
     margin-top: auto;
@@ -298,42 +286,48 @@ color: #16131E;
     padding: 20px;
 }
 
-#wrapper-show {
+#wrapper-shows {
     display: grid;
     grid-template-columns: 100%;
     grid-template-areas:
         'hd'
         'nav'
-        'cards'
+        'shows'
         'ft1'
         'ft2';
     gap: 10px;
 }
 
-.show-grid {
+.shows-grid {
     grid-area: shows;
     display: grid;
-    grid-template-columns: 33% 33% 33%;
+    grid-template-columns: 31% 31% 31%;
     justify-content: center;
     gap: 20px;
     padding: 20px;
 }
 
-.show-item {
+.shows-item {
     background-color: #1e1e1e;
     border: 2px solid rgba(119, 76, 190, 1);
     padding: 20px;
     text-align: center;
 }
 
-.show-item img {
+.shows-item img {
     width: 100%;
     height: 180px;
     object-fit: cover;
     margin-bottom: 10px;
 }
 
-.show-item p {
+.shows-item img:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease-in-out;
+    box-shadow: 0 0 10px rgba(119, 76, 190, 0.75);
+}
+
+.shows-item p {
     font-size: 15px;
 font-weight: bold;
 }
